@@ -1,34 +1,53 @@
-## Hi there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px"></a>
+# Hi, I'm Yasin Tarakçı 👋
 
-#### I'm a Software Developer working in Istanbul, Turkey.
+Software Developer based in Istanbul, Turkey, building backend systems and shipping AI/ML into production.
 
-* 💻 I am working as a Software Developer at [MDP Group](https://www.linkedin.com/company/digitalmdp)
-* 🎓 I graduated from [Marmara University](https://www.marmara.edu.tr/en/) with a BSc in Computer Engineering.
-* 📄 Researching and Developing Deep Learning algorithms for Federated Learning.
-* ⚙️ Love to use Python. Also I am interested in JavaScipt, NodeJS and Go.
-* 🌱 I’m currently learning Spring Boot for Backend Development.
-* 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/yasintarakci/), [Gmail](mailto:yasintarakci42@gmail.com)
+- 💼 Software Developer at [MDP Group](https://www.linkedin.com/company/digitalmdp) — lead backend developer on an enterprise e-tendering platform, and building LLM/VLM-powered services for support automation and document understanding.
+- 🎓 MSc student in Computer Engineering at Yıldız Technical University (GPA 4.0/4.0), researching image-to-image generation for histopathology (H&E → IHC).
+- 📄 Co-author, *"Wavelet-Based Loss Function Approach for Synthetic IHC Generation from H&E in Breast Cancer Histopathology Images,"* IEEE SIU 2026.
+- 🛠️ Backend: Node.js, Spring Boot, PostgreSQL, RabbitMQ, Redis, Docker. AI/ML: LLMs, VLMs, RAG, embeddings, PyTorch, TensorFlow.
+- 🌱 Deepening my experience with the Java/Spring Boot ecosystem.
+- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/yasintarakci/) or [Gmail](mailto:yasintarakci42@gmail.com).
 
-## 🚀💻 Technologies & Tools
-![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github)
-![Bitbucket](https://img.shields.io/badge/-Bitbucket-darkblue?style=flat-square&logo=bitbucket)
-![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visual-studio-code)
-![Docker](https://img.shields.io/badge/-Docker-black?style=flat-square&logo=docker)
-![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-black?style=flat-square&logo=rabbitmq)
+## Technologies & Tools
 
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=Python)
-![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript)
-![NodeJS](https://img.shields.io/badge/-NodeJS-black?style=flat-square&logo=Node.js)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-blue?style=flat-square&logo=postgresql)
-![MySQL](https://img.shields.io/badge/-MySQL-black?style=flat-square&logo=mysql)
-![MS SQL Server](https://img.shields.io/badge/-MS%20SQL%20Server-red?style=flat-square&logo=microsoft-sql-server)
-![MongoDB](https://img.shields.io/badge/-MongoDB-black?style=flat-square&logo=mongodb)
-![Linux](https://img.shields.io/badge/Linux-black?style=flat-square&logo=linux)
-![Java](https://img.shields.io/badge/-Java-black?style=flat-square&logo=java)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 
-## My GitHub Stats
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MSSQL](https://img.shields.io/badge/-MS%20SQL%20Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
+![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
 
-<p align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs?username=ysntrkc&show_icons=true&theme=gotham&locale=en&layout=compact" alt="ysntrkc"/>
-<p align="center">&nbsp;<img src="https://github-readme-stats.vercel.app/api?username=ysntrkc&show_icons=true&theme=gotham&count_private=true" alt="ysntrkc"/>
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Jenkins](https://img.shields.io/badge/-Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Azure](https://img.shields.io/badge/-Azure%20AI%20Foundry-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+
+## What I've been building
+
+- **AI-assisted bid evaluation** — a multi-criteria scoring model for supplier bids with LLM-generated comparative summaries, part of an e-tendering platform integrated with SAP ERP.
+- **LLM-powered support ticket recommendation** — retrieval-augmented pipeline combining vision-language model descriptions, embeddings, and a vector store to surface similar past tickets and draft resolutions.
+- **Document compliance & extraction** — an OCR + LLM pipeline that validates enterprise documents (certifications, signature circulars) against compliance rules.
+- **H&E → IHC image generation (MSc thesis)** — generative deep learning for virtual staining in breast cancer histopathology, with a wavelet-based loss function published at IEEE SIU 2026.
+
+## GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ysntrkc&show_icons=true&theme=tokyonight&count_private=true" alt="ysntrkc's GitHub stats" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ysntrkc&show_icons=true&theme=tokyonight&locale=en&layout=compact" alt="Top Languages" height="165"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ysntrkc&theme=tokyonight" alt="ysntrkc's GitHub streak"/>
+</p>
