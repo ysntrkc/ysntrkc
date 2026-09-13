@@ -4,7 +4,7 @@ Software Developer based in Istanbul, Turkey, building backend systems and shipp
 
 - 💼 Software Developer at [MDP Group](https://www.linkedin.com/company/digitalmdp) — lead backend developer on an enterprise e-tendering platform, and building LLM/VLM-powered services for support automation and document understanding.
 - 🎓 MSc student in Computer Engineering at Yıldız Technical University (GPA 4.0/4.0), researching image-to-image generation for histopathology (H&E → IHC).
-- 📄 Co-author, *"Wavelet-Based Loss Function Approach for Synthetic IHC Generation from H&E in Breast Cancer Histopathology Images,"* IEEE SIU 2026.
+- 📄 Co-author, *"Wavelet-Based Loss Function Approach for Synthetic IHC Generation from H&E in Breast Cancer Histopathology Images,"* IEEE SIU 2026. [DOI: 10.1109/SIU71813.2026.11636639](https://doi.org/10.1109/SIU71813.2026.11636639)
 - 🛠️ Backend: Node.js, Spring Boot, PostgreSQL, RabbitMQ, Redis, Docker. AI/ML: LLMs, VLMs, RAG, embeddings, PyTorch, TensorFlow.
 - 🌱 Deepening my experience with the Java/Spring Boot ecosystem.
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/yasintarakci/) or [Gmail](mailto:yasintarakci42@gmail.com).
@@ -44,8 +44,8 @@ Software Developer based in Istanbul, Turkey, building backend systems and shipp
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ysntrkc&show_icons=true&theme=tokyonight&count_private=true" alt="ysntrkc's GitHub stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ysntrkc&show_icons=true&theme=tokyonight&locale=en&layout=compact" alt="Top Languages" height="165"/>
+  <img src="https://github-readme-stats-sigma-red.vercel.app/api?username=ysntrkc&show_icons=true&theme=tokyonight&count_private=true" alt="ysntrkc's GitHub stats" height="165"/>
+  <img src="https://github-readme-stats-sigma-red.vercel.app/api/top-langs?username=ysntrkc&show_icons=true&theme=tokyonight&locale=en&layout=compact" alt="Top Languages" height="165"/>
 </p>
 
 <p align="center">
