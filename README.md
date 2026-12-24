@@ -34,6 +34,13 @@ Software Developer based in Istanbul, Turkey, building backend systems and shipp
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Azure](https://img.shields.io/badge/-Azure%20AI%20Foundry-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 
+## Open source
+
+- **[Reprise](https://github.com/ysntrkc/reprise)** — an offline-first workout log with a web app, a native Android app, and an MCP server that gives AI assistants scoped access to training data. Java, Spring Boot, PostgreSQL, React, TypeScript, Kotlin. [Website](https://reprise.fyi)
+- **[FocusFlow](https://github.com/ysntrkc/focusflow)** — a focus timer and planner for sustained work: one timer across web, desktop, and Android, with "where I left off" notes, daily planning, and weekly summaries. Java, Spring Boot, PostgreSQL, React, TypeScript, Tauri, Kotlin Multiplatform. [Web app](https://focusflow.ysntrkc.dev)
+- **[Breaksmith](https://github.com/ysntrkc/breaksmith)** — a break reminder for Windows and macOS, based on [Stretchly](https://github.com/hovancik/stretchly) and rewritten from Electron to Rust. Rust, Tauri, JavaScript. [Download](https://github.com/ysntrkc/breaksmith/releases/latest)
+- **[TrackBack](https://github.com/ysntrkc/trackback-listening-insights)** — Spotify listening insights: what is playing now, recent plays, and top tracks and artists, plus a mode that reads your Spotify data export entirely in the browser. Python, FastAPI, React, JavaScript. [Web app](https://trackback.ysntrkc.dev)
+
 ## What I've been building
 
 - **AI-assisted bid evaluation** — a multi-criteria scoring model for supplier bids with LLM-generated comparative summaries, part of an e-tendering platform integrated with SAP ERP.
