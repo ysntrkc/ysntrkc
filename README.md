@@ -2,11 +2,11 @@
 
 Software Developer based in Istanbul, Turkey, specializing in backend architecture and microservices, and in bringing AI/ML into production.
 
-- 💼 Software Developer at [MDP Group](https://www.linkedin.com/company/digitalmdp) — lead backend developer on an enterprise e-tendering platform, also working on its AI features and frontend, and building LLM/VLM-powered services for support automation and document understanding.
+- 💼 Software Developer at [MDP Group](https://www.linkedin.com/company/digitalmdp) — lead backend developer on an enterprise e-tendering platform, also working on its AI features and frontend, and building LLM/VLM-powered services for support automation and document verification.
 - 🎓 MSc student in Computer Engineering at Yıldız Technical University (GPA 4.0/4.0), researching image-to-image generation for histopathology (H&E → IHC).
 - 📄 Co-author, *"Wavelet-Based Loss Function Approach for Synthetic IHC Generation from H&E in Breast Cancer Histopathology Images,"* IEEE SIU 2026. [DOI: 10.1109/SIU71813.2026.11636639](https://doi.org/10.1109/SIU71813.2026.11636639)
 - 🚀 I also build and run open-source apps end to end: APIs and servers, plus the web, desktop, and Android clients that use them.
-- 🛠️ Backend: Node.js, Spring Boot, FastAPI, PostgreSQL, RabbitMQ, Redis, Docker. AI/ML: LLMs, VLMs, RAG, embeddings, MCP servers, PyTorch, TensorFlow. Apps: React, Tauri, Kotlin Multiplatform.
+- 🛠️ Backend: Node.js, Express, Spring Boot, FastAPI, SQL Server, PostgreSQL, RabbitMQ, Redis, Docker. AI/ML: LLMs, VLMs, RAG, embeddings, MCP servers, PyTorch, TensorFlow. Apps: React, Tauri, Kotlin Multiplatform.
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/yasintarakci/) or [Gmail](mailto:yasintarakci42@gmail.com).
 
 ## Technologies & Tools
@@ -51,8 +51,10 @@ Software Developer based in Istanbul, Turkey, specializing in backend architectu
 ## Work & research
 
 - **Enterprise e-tendering platform** — turns SAP purchase requisitions into tenders, collects supplier bids in five tender types including live auctions, and writes the results back to SAP. I lead the backend and also work on the AI side (explainable bid scoring, AI negotiation and chat assistant integration) and the React frontend. Node.js, SQL Server, Redis, RabbitMQ, Socket.IO, React.
-- **LLM-powered support ticket recommendation** — retrieval-augmented pipeline combining vision-language model descriptions, embeddings, and a vector store to surface similar past tickets and draft resolutions.
-- **Document compliance & extraction** — an OCR + LLM pipeline that validates enterprise documents (certifications, signature circulars) against compliance rules.
+- **Supplier relationship management product** — a multi-tenant product built within a larger team, where I developed supplier evaluation with traceable scoring, and report pages that administrators define without code changes. Node.js, SQL Server, RabbitMQ, SAP, React.
+- **LLM-powered support ticket recommendation** — finds similar past tickets among about 11,000 Jira tickets and drafts a cited resolution, with vision-model captions for screenshots, reranking, and a confidence gate that withholds weak answers. Python, FastAPI, PostgreSQL, pgvector.
+- **AI document verification** — a service that checks supplier documents against their application. I added the rules for sole proprietors and the Node.js integration with the supplier portal and SAP.
+- **oneri.io** — a continuous improvement product, where I contributed features over three years and built integrations for employee data from customer systems. Node.js, MongoDB, Redis, RabbitMQ.
 - **H&E → IHC image generation (MSc thesis)** — generative deep learning for virtual staining in breast cancer histopathology, with a wavelet-based loss function published at IEEE SIU 2026.
 
 ## GitHub Stats
