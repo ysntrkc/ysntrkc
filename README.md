@@ -2,7 +2,7 @@
 
 Software Developer based in Istanbul, Turkey, specializing in backend architecture and microservices, and in bringing AI/ML into production.
 
-- 💼 Software Developer at [MDP Group](https://www.linkedin.com/company/digitalmdp) — lead backend developer on an enterprise e-tendering platform, and building LLM/VLM-powered services for support automation and document understanding.
+- 💼 Software Developer at [MDP Group](https://www.linkedin.com/company/digitalmdp) — lead backend developer on an enterprise e-tendering platform, also working on its AI features and frontend, and building LLM/VLM-powered services for support automation and document understanding.
 - 🎓 MSc student in Computer Engineering at Yıldız Technical University (GPA 4.0/4.0), researching image-to-image generation for histopathology (H&E → IHC).
 - 📄 Co-author, *"Wavelet-Based Loss Function Approach for Synthetic IHC Generation from H&E in Breast Cancer Histopathology Images,"* IEEE SIU 2026. [DOI: 10.1109/SIU71813.2026.11636639](https://doi.org/10.1109/SIU71813.2026.11636639)
 - 🚀 I also build and run open-source apps end to end: APIs and servers, plus the web, desktop, and Android clients that use them.
@@ -50,7 +50,7 @@ Software Developer based in Istanbul, Turkey, specializing in backend architectu
 
 ## Work & research
 
-- **AI-assisted bid evaluation** — a multi-criteria scoring model for supplier bids with LLM-generated comparative summaries, part of an e-tendering platform integrated with SAP ERP.
+- **Enterprise e-tendering platform** — turns SAP purchase requisitions into tenders, collects supplier bids in five tender types including live auctions, and writes the results back to SAP. I lead the backend and also work on the AI side (explainable bid scoring, AI negotiation and chat assistant integration) and the React frontend. Node.js, SQL Server, Redis, RabbitMQ, Socket.IO, React.
 - **LLM-powered support ticket recommendation** — retrieval-augmented pipeline combining vision-language model descriptions, embeddings, and a vector store to surface similar past tickets and draft resolutions.
 - **Document compliance & extraction** — an OCR + LLM pipeline that validates enterprise documents (certifications, signature circulars) against compliance rules.
 - **H&E → IHC image generation (MSc thesis)** — generative deep learning for virtual staining in breast cancer histopathology, with a wavelet-based loss function published at IEEE SIU 2026.
