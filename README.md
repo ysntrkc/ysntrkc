@@ -56,7 +56,7 @@ Software Developer based in Istanbul, Turkey, specializing in backend architectu
 - **Support ticket recommendation with LLMs** — finds similar cases among about 11,000 past Jira tickets and suggests solutions with cited sources. It describes screenshots with a vision model, reranks search results, and holds back suggestions with low confidence. Python, FastAPI, PostgreSQL, pgvector.
 - **AI document verification** — a service that checks supplier documents against their application. I added the rules for sole proprietors and the Node.js integration with the supplier portal and SAP.
 - **oneri.io** — a continuous improvement product, where I contributed features over three years and built integrations for employee data from customer systems. Node.js, MongoDB, Redis, RabbitMQ.
-- **H&E → IHC image generation (MSc thesis)** — generative deep learning for virtual staining in breast cancer histopathology, with a wavelet-based loss function published at IEEE SIU 2026.
+- **MSc research: Virtual staining in breast cancer histopathology using deep learning** — generative deep learning that translates H&E-stained images into virtual IHC stains.
 
 ## GitHub Stats
 
