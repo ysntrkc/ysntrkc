@@ -7,6 +7,7 @@ Software Developer based in Istanbul, Turkey, specializing in backend architectu
 - 📄 Co-author, *"Wavelet-Based Loss Function Approach for Synthetic IHC Generation from H&E in Breast Cancer Histopathology Images,"* IEEE SIU 2026. [DOI: 10.1109/SIU71813.2026.11636639](https://doi.org/10.1109/SIU71813.2026.11636639)
 - 🚀 I also build and run open-source apps end to end: APIs and servers, plus the web, desktop, and Android clients that use them.
 - 🛠️ Backend: Node.js, Express, Spring Boot, FastAPI, SQL Server, PostgreSQL, RabbitMQ, Redis, Docker. AI/ML: LLMs, VLMs, RAG, embeddings, MCP servers, PyTorch, TensorFlow. Apps: React, Tauri, Kotlin Multiplatform.
+- 🌐 Portfolio: [ysntrkc.dev](https://ysntrkc.dev)
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/yasintarakci/) or [Gmail](mailto:yasintarakci42@gmail.com).
 
 ## Technologies & Tools
